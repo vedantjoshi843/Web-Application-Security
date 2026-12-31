@@ -57,3 +57,7 @@ Lab Successfully Completed.
 
 Vedant Joshi
 GitHub: https://github.com/vedantjoshi843/
+
+## Stored XSS Evidence
+
+![Stored XSS](./stored%20xss.jpg)
