@@ -65,5 +65,15 @@ Vedant Joshi
 GitHub:
 https://github.com/vedantjoshi843/
 
+
+## Lab Evidence
+
 ### Reflected XSS
-![Reflected XSS](../Reports/reflected xss.jpg)
+![Reflected XSS](../Screenshots/reflected-xss.jpg)
+
+### Stored XSS
+![Stored XSS](../Screenshots/stored-xss.jpg)
+
+### SQL Injection UNION
+![SQL Injection](../Screenshots/sql-injection-union.jpg)
+
