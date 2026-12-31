@@ -91,3 +91,32 @@ All testing was performed in authorized
 training environments.
 
 No unauthorized testing is performed.
+
+
+---
+
+# 📂 Security Lab Reports
+
+Explore my completed cybersecurity
+training lab reports.
+
+### 1. Reflected XSS
+[View Reflected XSS Report](Reports/Reflected-XSS-Report.md)
+
+### 2. Stored XSS
+[View Stored XSS Report](Reports/Stored-XSS-Report.md)
+
+### 3. SQL Injection UNION
+[View SQL Injection Report](Reports/SQL-Injection-UNION-Report.md)
+
+---
+
+# 📈 Learning Progress
+
+| Security Topic | Status |
+|---|---|
+| Reflected XSS | Completed |
+| Stored XSS | Completed |
+| SQL Injection UNION | Completed |
+| API Security | Learning |
+| Authentication Testing | Learning |
