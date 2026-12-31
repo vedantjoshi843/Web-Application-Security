@@ -66,4 +66,4 @@ GitHub:
 https://github.com/vedantjoshi843/
 
 ### Reflected XSS
-![Reflected XSS](../Screenshots/reflected-xss.jpg)
+![Reflected XSS](../Reports/reflected xss.jpg)
