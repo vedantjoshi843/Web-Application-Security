@@ -55,3 +55,39 @@ https://github.com/vedantjoshi843/
 
 LinkedIn:
 https://www.linkedin.com/in/vedant-joshi-b6495839b
+
+
+---
+
+# 🚀 My Cybersecurity Projects
+
+## Project 01: Reflected XSS
+
+- Type: Web Application Security
+- Platform: PortSwigger Web Security Academy
+- Status: Lab Completed
+- Report: Reports/Reflected-XSS-Report.md
+
+## Project 02: Stored XSS
+
+- Type: Web Application Security
+- Platform: PortSwigger Web Security Academy
+- Status: Lab Completed
+- Report: Reports/Stored-XSS-Report.md
+
+## Project 03: SQL Injection UNION
+
+- Type: Database Security
+- Platform: PortSwigger Web Security Academy
+- Status: Lab Completed
+- Report: Reports/SQL-Injection-UNION-Report.md
+
+---
+
+## 📌 Disclaimer
+
+These are educational security lab exercises.
+All testing was performed in authorized
+training environments.
+
+No unauthorized testing is performed.
