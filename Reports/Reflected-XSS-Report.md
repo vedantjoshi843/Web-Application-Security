@@ -69,4 +69,4 @@ https://github.com/vedantjoshi843/
 
 Lab evidence screenshot:
 
-![Reflected XSS Lab Evidence](../Screenshots/reflected-xss-lab-evidence.png)
+![Reflected XSS Lab Evidence](../Screenshots/reflected xss.png)
